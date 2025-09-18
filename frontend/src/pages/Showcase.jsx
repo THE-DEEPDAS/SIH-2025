@@ -631,6 +631,12 @@ const Showcase = () => {
           url: "https://huggingface.co/datasets/TheDeepDas/Phytoplanktons-Enumeration-Without-Overlap/resolve/main/pre-processed%20dataset.zip"
         },
         {
+          name: "Pre-processed Dataset with Overlap",
+          description: "Dataset with preprocessing applied for faster training and evaluation.",
+          size: "376 MB",
+          url: "https://huggingface.co/datasets/TheDeepDas/Phytoplankton-Enumeration/blob/main/preprocessed%20overlap.zip"
+        },
+        {
           name: "Deep Dataset with Overlap",
           description: "Original deep dataset including overlapping phytoplanktons.",
           size: "28.1 MB",
